@@ -11,7 +11,7 @@
         "@testing-library/user-event": "^7.1.2",
         "connected-react-router": "^6.8.0",
         "dotenv": "^8.2.0",
-        "firebase": "^7.14.2",
+        "firebase": "^13.5.0",
         "firebaseui": "^4.6.1",
         "immer": "^8.0.1",
         "material-ui-image": "^3.3.0",
